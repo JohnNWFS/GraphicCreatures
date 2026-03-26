@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"shape_lab_core",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"shape_lab_core",
+  "parent":{
+    "name":"GraphicCreatures",
+    "path":"GraphicCreatures.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
